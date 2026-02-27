@@ -1,0 +1,17 @@
+# ROOT data files
+*.root
+
+#images
+*.png
+*.jpg
+
+#Python Cache
+_pycache__/
+*._pyc
+
+#Jupyter Checkpoints
+.ipynb_checkpoints/
+
+#Virtual environemnts
+venv/
+.env/
